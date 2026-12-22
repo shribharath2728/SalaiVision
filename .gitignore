@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+ai-service-python/outputs/
+
+# Node / Vite
+frontend-dashboard/node_modules/
+frontend-dashboard/dist/
+
+# Java / Maven / Runtime data
+backend-springboot/target/
+backend-springboot/uploads/
+backend-springboot/data/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
